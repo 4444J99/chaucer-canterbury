@@ -56,7 +56,7 @@ chaucer-canterbury transcribe "The double sorwe of Troilus to tellen,"
 chaucer-canterbury audit-corpus data/s2_calibration/troilus_book1_proem.json
 chaucer-canterbury validate-holdout --set H1
 chaucer-canterbury validate-holdout --set ALL --output reports/validation-02-v0.2.json
-chaucer-canterbury calibrate-operator
+chaucer-canterbury calibrate
 chaucer-canterbury generate-turn --speaker plowman
 chaucer-canterbury run-counterfactuals
 ```
@@ -73,4 +73,4 @@ chaucer-canterbury-server
 ## Open Owner Decisions
 
 - **Repository License (`LICENSE`):** No open-source license has been assumed or added; `pyproject.toml` marks licensing as `Proprietary - owner decision pending` until the repository owner selects a license.
-- **GitHub Visibility:** Created as a `--private` repository under `4444J99/chaucer-canterbury` pending owner review for public release.
+- **GitHub Visibility:** The repository is public (read from GitHub on 2026-12-24). It was first created private pending owner review. No license is granted while the decision above is open.
